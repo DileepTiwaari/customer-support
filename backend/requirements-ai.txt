@@ -1,0 +1,7 @@
+# Optional production integrations for RAG, MongoDB persistence, and local vector memory.
+# Install after the core API is running:
+# python -m pip install -r requirements-ai.txt
+
+langchain==0.3.13
+chromadb==0.5.23
+pymongo==4.10.1

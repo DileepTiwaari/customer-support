@@ -1,0 +1,15 @@
+# Environments
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Node / Frontend
+node_modules/
+dist/
+.npm/
+.vite/

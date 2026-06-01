@@ -1,0 +1,191 @@
+{
+  "events": [
+    {
+      "session_id": "smoke-test",
+      "customer_id": "demo",
+      "language": "en",
+      "emotion": "angry",
+      "intent": "payment_failure",
+      "confidence": 0.9,
+      "escalated": true,
+      "low_bandwidth": false,
+      "timestamp": "2026-05-25T06:28:43.091340+00:00"
+    },
+    {
+      "session_id": "fbbf3250-259a-414b-af2f-01d20ae2e9f7",
+      "customer_id": "demo-customer-101",
+      "language": "en",
+      "emotion": "neutral",
+      "intent": "general_support",
+      "confidence": 0.7,
+      "escalated": false,
+      "low_bandwidth": false,
+      "timestamp": "2026-05-30T06:04:47.676781+00:00"
+    },
+    {
+      "session_id": "fbbf3250-259a-414b-af2f-01d20ae2e9f7",
+      "customer_id": "demo-customer-101",
+      "language": "en",
+      "emotion": "neutral",
+      "intent": "general_support",
+      "confidence": 0.7,
+      "escalated": false,
+      "low_bandwidth": false,
+      "timestamp": "2026-05-30T06:05:19.732701+00:00"
+    },
+    {
+      "session_id": "fbbf3250-259a-414b-af2f-01d20ae2e9f7",
+      "customer_id": "demo-customer-101",
+      "language": "en",
+      "emotion": "urgent",
+      "intent": "general_support",
+      "confidence": 0.8,
+      "escalated": true,
+      "low_bandwidth": false,
+      "timestamp": "2026-05-30T06:05:43.850079+00:00"
+    },
+    {
+      "session_id": "fbbf3250-259a-414b-af2f-01d20ae2e9f7",
+      "customer_id": "demo-customer-101",
+      "language": "en",
+      "emotion": "frustrated",
+      "intent": "general_support",
+      "confidence": 0.75,
+      "escalated": false,
+      "low_bandwidth": false,
+      "timestamp": "2026-05-30T06:06:54.234752+00:00"
+    },
+    {
+      "session_id": "fbbf3250-259a-414b-af2f-01d20ae2e9f7",
+      "customer_id": "demo-customer-101",
+      "language": "en",
+      "emotion": "neutral",
+      "intent": "general_support",
+      "confidence": 0.7,
+      "escalated": false,
+      "low_bandwidth": false,
+      "timestamp": "2026-05-30T06:07:28.712613+00:00"
+    },
+    {
+      "session_id": "13f14b66-69e2-4d4c-a63d-a8eafb77a2de",
+      "customer_id": "demo-customer-101",
+      "language": "en",
+      "emotion": "neutral",
+      "intent": "general_support",
+      "confidence": 0.7,
+      "escalated": false,
+      "low_bandwidth": false,
+      "timestamp": "2026-05-30T06:18:08.867513+00:00"
+    },
+    {
+      "session_id": "13f14b66-69e2-4d4c-a63d-a8eafb77a2de",
+      "customer_id": "demo-customer-101",
+      "language": "en",
+      "emotion": "neutral",
+      "intent": "general_support",
+      "confidence": 0.7,
+      "escalated": false,
+      "low_bandwidth": false,
+      "timestamp": "2026-05-30T06:18:21.984037+00:00"
+    },
+    {
+      "session_id": "1fd6be19-3a47-48f7-91fa-5f83be56871d",
+      "customer_id": "demo-customer-101",
+      "language": "hi",
+      "emotion": "frustrated",
+      "intent": "order_tracking",
+      "confidence": 0.84,
+      "escalated": false,
+      "low_bandwidth": false,
+      "timestamp": "2026-06-01T06:48:33.860376+00:00"
+    },
+    {
+      "session_id": "1fd6be19-3a47-48f7-91fa-5f83be56871d",
+      "customer_id": "demo-customer-101",
+      "language": "en",
+      "emotion": "frustrated",
+      "intent": "general_support",
+      "confidence": 0.75,
+      "escalated": false,
+      "low_bandwidth": false,
+      "timestamp": "2026-06-01T06:49:36.384584+00:00"
+    },
+    {
+      "session_id": "2120e471-f2e6-4e05-aee3-855e12da55a6",
+      "customer_id": "demo-customer-101",
+      "language": "en",
+      "emotion": "neutral",
+      "intent": "general_support",
+      "confidence": 0.7,
+      "escalated": false,
+      "low_bandwidth": false,
+      "timestamp": "2026-06-01T07:13:20.060691+00:00"
+    },
+    {
+      "session_id": "2120e471-f2e6-4e05-aee3-855e12da55a6",
+      "customer_id": "demo-customer-101",
+      "language": "en",
+      "emotion": "frustrated",
+      "intent": "technical_support",
+      "confidence": 0.84,
+      "escalated": false,
+      "low_bandwidth": false,
+      "timestamp": "2026-06-01T07:13:27.703011+00:00"
+    },
+    {
+      "session_id": "ed566038-e04a-4508-85f9-655be3f41a28",
+      "customer_id": "demo-customer-101",
+      "language": "en",
+      "emotion": "neutral",
+      "intent": "technical_support",
+      "confidence": 0.79,
+      "escalated": false,
+      "low_bandwidth": false,
+      "timestamp": "2026-06-01T08:23:17.862617+00:00"
+    },
+    {
+      "session_id": "ed566038-e04a-4508-85f9-655be3f41a28",
+      "customer_id": "demo-customer-101",
+      "language": "en",
+      "emotion": "urgent",
+      "intent": "payment_failure",
+      "confidence": 0.89,
+      "escalated": false,
+      "low_bandwidth": false,
+      "timestamp": "2026-06-01T08:24:07.520198+00:00"
+    },
+    {
+      "session_id": "ed566038-e04a-4508-85f9-655be3f41a28",
+      "customer_id": "demo-customer-101",
+      "language": "en",
+      "emotion": "frustrated",
+      "intent": "order_tracking",
+      "confidence": 0.84,
+      "escalated": false,
+      "low_bandwidth": false,
+      "timestamp": "2026-06-01T08:24:16.955654+00:00"
+    },
+    {
+      "session_id": "1818c2ed-a012-4f79-bbc6-0bc606a3dabe",
+      "customer_id": "demo-customer-101",
+      "language": "en",
+      "emotion": "frustrated",
+      "intent": "order_tracking",
+      "confidence": 0.84,
+      "escalated": false,
+      "low_bandwidth": false,
+      "timestamp": "2026-06-01T08:28:06.697508+00:00"
+    },
+    {
+      "session_id": "1818c2ed-a012-4f79-bbc6-0bc606a3dabe",
+      "customer_id": "demo-customer-101",
+      "language": "en",
+      "emotion": "frustrated",
+      "intent": "technical_support",
+      "confidence": 0.84,
+      "escalated": false,
+      "low_bandwidth": false,
+      "timestamp": "2026-06-01T08:29:17.171196+00:00"
+    }
+  ]
+}

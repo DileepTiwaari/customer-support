@@ -1,0 +1,20 @@
+[
+  {
+    "id": "user-4e9b5226e68c",
+    "name": "dileep",
+    "email": "dileeptiwaari999@gmail.com",
+    "role": "agent",
+    "password_hash": "$pbkdf2-sha256$29000$iHFuLeX8PyfkfO/93zuH0A$D/D6ToSWrQfUyDOzvrsbQQyDW7SYZ.7vPWIkTBwBcsg",
+    "created_at": "2026-06-01T07:24:34.121868+00:00",
+    "updated_at": "2026-06-01T07:24:34.121868+00:00"
+  },
+  {
+    "id": "user-40d43f99e5c7",
+    "name": "Support Ops Admin",
+    "email": "admin@voicebot.ai",
+    "role": "admin",
+    "password_hash": "$pbkdf2-sha256$29000$DAGgNObce2.t1TpnrNU6pw$siBgOn6gd5XtLdSMyhkjPyQF0ABqt9E6bZuKjqSBwv4",
+    "created_at": "2026-06-01T08:18:29.824832+00:00",
+    "updated_at": "2026-06-01T08:18:29.824832+00:00"
+  }
+]

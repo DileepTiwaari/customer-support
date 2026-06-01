@@ -1,0 +1,702 @@
+{
+  "smoke-test": {
+    "customer_id": "demo",
+    "turns": [
+      {
+        "role": "customer",
+        "content": "I paid but my payment failed and I am angry!",
+        "metadata": {
+          "language": "en",
+          "emotion": "angry",
+          "intent": "payment_failure"
+        },
+        "timestamp": "2026-05-25T06:28:43.074018+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "I'm really sorry for the inconvenience. I will prioritize this immediately. Support ticket created. Priority human handoff requested. Your case is being tracked, and I will stay with you until it is resolved.",
+        "metadata": {
+          "language": "en",
+          "emotion": "angry",
+          "intent": "payment_failure",
+          "actions": [
+            {
+              "type": "ticket_created",
+              "label": "Support ticket created",
+              "ticket": {
+                "id": "TCK-F50ADAF3",
+                "customer_id": "demo",
+                "title": "Payment failure investigation",
+                "description": "I paid but my payment failed and I am angry!",
+                "priority": "critical",
+                "status": "escalated",
+                "emotion": "angry",
+                "language": "en",
+                "created_at": "2026-05-25T06:28:43.074018Z",
+                "updated_at": "2026-05-25T06:28:43.074018Z"
+              }
+            },
+            {
+              "type": "human_handoff",
+              "label": "Priority human handoff requested",
+              "eta_minutes": 3
+            }
+          ]
+        },
+        "timestamp": "2026-05-25T06:28:43.089850+00:00"
+      }
+    ],
+    "facts": [
+      "Customer has discussed a payment issue."
+    ]
+  },
+  "fbbf3250-259a-414b-af2f-01d20ae2e9f7": {
+    "customer_id": "demo-customer-101",
+    "turns": [
+      {
+        "role": "customer",
+        "content": "hello",
+        "metadata": {
+          "language": "en",
+          "emotion": "neutral",
+          "intent": "general_support"
+        },
+        "timestamp": "2026-05-30T06:04:46.147981+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Hello. I've already created a support ticket for you (TCK-C1C158A4). What seems to be the issue you're facing today?",
+        "metadata": {
+          "language": "en",
+          "emotion": "neutral",
+          "intent": "general_support",
+          "actions": [
+            {
+              "type": "ticket_created",
+              "label": "Support ticket created",
+              "ticket": {
+                "id": "TCK-C1C158A4",
+                "customer_id": "demo-customer-101",
+                "title": "Customer support request",
+                "description": "hello",
+                "priority": "medium",
+                "status": "open",
+                "emotion": "neutral",
+                "language": "en",
+                "created_at": "2026-05-30T06:04:46.150108Z",
+                "updated_at": "2026-05-30T06:04:46.150108Z"
+              }
+            }
+          ]
+        },
+        "timestamp": "2026-05-30T06:04:47.674787+00:00"
+      },
+      {
+        "role": "customer",
+        "content": "i want loan",
+        "metadata": {
+          "language": "en",
+          "emotion": "neutral",
+          "intent": "general_support"
+        },
+        "timestamp": "2026-05-30T06:05:19.091441+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "I've taken note of your loan request. I've also updated your support ticket (TCK-C1C158A4) with this information. Our loan department will review your request shortly. Can you please tell me a bit more about the loan you're looking for, such as the amount and purpose?",
+        "metadata": {
+          "language": "en",
+          "emotion": "neutral",
+          "intent": "general_support",
+          "actions": [
+            {
+              "type": "ticket_created",
+              "label": "Support ticket created",
+              "ticket": {
+                "id": "TCK-5292ED46",
+                "customer_id": "demo-customer-101",
+                "title": "Customer support request",
+                "description": "i want loan",
+                "priority": "medium",
+                "status": "open",
+                "emotion": "neutral",
+                "language": "en",
+                "created_at": "2026-05-30T06:05:19.091441Z",
+                "updated_at": "2026-05-30T06:05:19.091441Z"
+              }
+            }
+          ]
+        },
+        "timestamp": "2026-05-30T06:05:19.730700+00:00"
+      },
+      {
+        "role": "customer",
+        "content": "i want to know about the loan",
+        "metadata": {
+          "language": "en",
+          "emotion": "urgent",
+          "intent": "general_support"
+        },
+        "timestamp": "2026-05-30T06:05:43.120489+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "I completely understand your urgency, and I apologize if there's been any delay. I've already created a support ticket for you (TCK-C1C158A4) and updated it with your loan request. I've also requested a priority human handoff, and someone from our loan department will be with you within the next 3 minutes to discuss your loan options. Can you please hold for just a moment while I check on the status?",
+        "metadata": {
+          "language": "en",
+          "emotion": "urgent",
+          "intent": "general_support",
+          "actions": [
+            {
+              "type": "ticket_created",
+              "label": "Support ticket created",
+              "ticket": {
+                "id": "TCK-B4B882EA",
+                "customer_id": "demo-customer-101",
+                "title": "Customer support request",
+                "description": "i want to know about the loan",
+                "priority": "critical",
+                "status": "escalated",
+                "emotion": "urgent",
+                "language": "en",
+                "created_at": "2026-05-30T06:05:43.122267Z",
+                "updated_at": "2026-05-30T06:05:43.122267Z"
+              }
+            },
+            {
+              "type": "human_handoff",
+              "label": "Priority human handoff requested",
+              "eta_minutes": 3
+            }
+          ]
+        },
+        "timestamp": "2026-05-30T06:05:43.849053+00:00"
+      },
+      {
+        "role": "customer",
+        "content": "I am facing problems in my",
+        "metadata": {
+          "language": "en",
+          "emotion": "frustrated",
+          "intent": "general_support"
+        },
+        "timestamp": "2026-05-30T06:06:53.563863+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "I apologize for the frustration you're experiencing, and I'm here to help. I see that you've already started telling me about the issues you're facing. I've created a new support ticket for you (TCK-D9FA7F0C) to ensure we can track and resolve your concerns efficiently. Can you please complete your sentence and tell me more about the problems you're encountering?",
+        "metadata": {
+          "language": "en",
+          "emotion": "frustrated",
+          "intent": "general_support",
+          "actions": [
+            {
+              "type": "ticket_created",
+              "label": "Support ticket created",
+              "ticket": {
+                "id": "TCK-D9FA7F0C",
+                "customer_id": "demo-customer-101",
+                "title": "Customer support request",
+                "description": "I am facing problems in my",
+                "priority": "high",
+                "status": "open",
+                "emotion": "frustrated",
+                "language": "en",
+                "created_at": "2026-05-30T06:06:53.564863Z",
+                "updated_at": "2026-05-30T06:06:53.564863Z"
+              }
+            }
+          ]
+        },
+        "timestamp": "2026-05-30T06:06:54.233730+00:00"
+      },
+      {
+        "role": "customer",
+        "content": "ok",
+        "metadata": {
+          "language": "en",
+          "emotion": "neutral",
+          "intent": "general_support"
+        },
+        "timestamp": "2026-05-30T06:07:28.246393+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "I've created a support ticket for you (TCK-296AE5DB) to track our conversation. What seems to be the issue you're facing today, or how can I assist you further?",
+        "metadata": {
+          "language": "en",
+          "emotion": "neutral",
+          "intent": "general_support",
+          "actions": [
+            {
+              "type": "ticket_created",
+              "label": "Support ticket created",
+              "ticket": {
+                "id": "TCK-296AE5DB",
+                "customer_id": "demo-customer-101",
+                "title": "Customer support request",
+                "description": "ok",
+                "priority": "medium",
+                "status": "open",
+                "emotion": "neutral",
+                "language": "en",
+                "created_at": "2026-05-30T06:07:28.248371Z",
+                "updated_at": "2026-05-30T06:07:28.248371Z"
+              }
+            }
+          ]
+        },
+        "timestamp": "2026-05-30T06:07:28.708183+00:00"
+      }
+    ],
+    "facts": []
+  },
+  "13f14b66-69e2-4d4c-a63d-a8eafb77a2de": {
+    "customer_id": "demo-customer-101",
+    "turns": [
+      {
+        "role": "customer",
+        "content": "hii",
+        "metadata": {
+          "language": "en",
+          "emotion": "neutral",
+          "intent": "general_support"
+        },
+        "timestamp": "2026-05-30T06:18:08.208876+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Hi, thanks for reaching out. I've created a support ticket for you (TCK-D5AAAB47). What seems to be the issue or how can I assist you today?",
+        "metadata": {
+          "language": "en",
+          "emotion": "neutral",
+          "intent": "general_support",
+          "actions": [
+            {
+              "type": "ticket_created",
+              "label": "Support ticket created",
+              "ticket": {
+                "id": "TCK-D5AAAB47",
+                "customer_id": "demo-customer-101",
+                "title": "Customer support request",
+                "description": "hii",
+                "priority": "medium",
+                "status": "open",
+                "emotion": "neutral",
+                "language": "en",
+                "created_at": "2026-05-30T06:18:08.208876Z",
+                "updated_at": "2026-05-30T06:18:08.208876Z"
+              }
+            }
+          ]
+        },
+        "timestamp": "2026-05-30T06:18:08.865463+00:00"
+      },
+      {
+        "role": "customer",
+        "content": "hii",
+        "metadata": {
+          "language": "en",
+          "emotion": "neutral",
+          "intent": "general_support"
+        },
+        "timestamp": "2026-05-30T06:18:21.468518+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "I've already created a support ticket for you (TCK-D5AAAB47). To better assist you, could you please provide more details about the issue you're facing or what you need help with?",
+        "metadata": {
+          "language": "en",
+          "emotion": "neutral",
+          "intent": "general_support",
+          "actions": [
+            {
+              "type": "ticket_created",
+              "label": "Support ticket created",
+              "ticket": {
+                "id": "TCK-16F916EE",
+                "customer_id": "demo-customer-101",
+                "title": "Customer support request",
+                "description": "hii",
+                "priority": "medium",
+                "status": "open",
+                "emotion": "neutral",
+                "language": "en",
+                "created_at": "2026-05-30T06:18:21.469522Z",
+                "updated_at": "2026-05-30T06:18:21.469522Z"
+              }
+            }
+          ]
+        },
+        "timestamp": "2026-05-30T06:18:21.984037+00:00"
+      }
+    ],
+    "facts": []
+  },
+  "1fd6be19-3a47-48f7-91fa-5f83be56871d": {
+    "customer_id": "demo-customer-101",
+    "turns": [
+      {
+        "role": "customer",
+        "content": "Order / Shipping Issues",
+        "metadata": {
+          "language": "hi",
+          "emotion": "frustrated",
+          "intent": "order_tracking"
+        },
+        "timestamp": "2026-06-01T06:48:23.004090+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "\u092e\u093e\u092b\u093c \u0915\u0940\u091c\u093f\u092f\u0947, \u092e\u0948\u0902 \u0938\u092e\u091d\u0924\u093e \u0939\u0942\u0901 \u0915\u093f \u0906\u092a \u0905\u092a\u0928\u0947 \u0911\u0930\u094d\u0921\u0930 \u0915\u0940 \u0938\u094d\u0925\u093f\u0924\u093f \u0915\u0947 \u092c\u093e\u0930\u0947 \u092e\u0947\u0902 \u091a\u093f\u0902\u0924\u093f\u0924 \u0939\u0948\u0902\u0964 \u092e\u0948\u0902\u0928\u0947 \u0906\u092a\u0915\u0947 \u0911\u0930\u094d\u0921\u0930 \u0915\u0940 \u091c\u093e\u0928\u0915\u093e\u0930\u0940 \u0926\u0947\u0916\u0940 \u0939\u0948 \u0914\u0930 \u092a\u093e\u092f\u093e \u0939\u0948 \u0915\u093f \u092f\u0939 \u0905\u092d\u0940 \u091f\u094d\u0930\u093e\u0902\u091c\u093c\u093f\u091f \u092e\u0947\u0902 \u0939\u0948 \u0914\u0930 2026-06-03 \u0924\u0915 \u092a\u0939\u0941\u0901\u091a\u0928\u0947 \u0915\u0940 \u0909\u092e\u094d\u092e\u0940\u0926 \u0939\u0948\u0964 \u0915\u094d\u092f\u093e \u0906\u092a \u092e\u0941\u091d\u0947 \u092c\u0924\u093e \u0938\u0915\u0924\u0947 \u0939\u0948\u0902 \u0915\u093f \u0906\u092a\u0915\u094b \u0915\u094d\u092f\u093e \u0938\u092e\u0938\u094d\u092f\u093e \u0906 \u0930\u0939\u0940 \u0939\u0948 \u0924\u093e\u0915\u093f \u092e\u0948\u0902 \u0906\u092a\u0915\u0940 \u092e\u0926\u0926 \u0915\u0930 \u0938\u0915\u0942\u0901?",
+        "metadata": {
+          "language": "hi",
+          "emotion": "frustrated",
+          "intent": "order_tracking",
+          "actions": [
+            {
+              "type": "order_tracking",
+              "label": "Order status fetched",
+              "eta": "2026-06-03",
+              "status": "In transit"
+            }
+          ]
+        },
+        "timestamp": "2026-06-01T06:48:33.860376+00:00"
+      },
+      {
+        "role": "customer",
+        "content": "i am getting technical / Product Issues",
+        "metadata": {
+          "language": "en",
+          "emotion": "frustrated",
+          "intent": "general_support"
+        },
+        "timestamp": "2026-06-01T06:49:35.427441+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "I apologize for the frustration you're experiencing with the technical/product issues. I've already created a support ticket (TCK-87151B0F) to expedite the resolution process. Our technical team will review your case and get in touch with you soon. Can you please provide more details about the issue you're facing so I can update the ticket and ensure a speedy resolution?",
+        "metadata": {
+          "language": "en",
+          "emotion": "frustrated",
+          "intent": "general_support",
+          "actions": [
+            {
+              "type": "ticket_created",
+              "label": "Support ticket created",
+              "ticket": {
+                "id": "TCK-87151B0F",
+                "customer_id": "demo-customer-101",
+                "title": "Customer support request",
+                "description": "i am getting technical / Product Issues",
+                "priority": "high",
+                "status": "open",
+                "emotion": "frustrated",
+                "language": "en",
+                "created_at": "2026-06-01T06:49:35.428649Z",
+                "updated_at": "2026-06-01T06:49:35.428649Z"
+              }
+            }
+          ]
+        },
+        "timestamp": "2026-06-01T06:49:36.383585+00:00"
+      }
+    ],
+    "facts": [
+      "Customer has discussed an order concern."
+    ]
+  },
+  "2120e471-f2e6-4e05-aee3-855e12da55a6": {
+    "customer_id": "demo-customer-101",
+    "turns": [
+      {
+        "role": "customer",
+        "content": "hii",
+        "metadata": {
+          "language": "en",
+          "emotion": "neutral",
+          "intent": "general_support",
+          "routing_decision": {
+            "intent": "general_support",
+            "sentiment": "neutral",
+            "ticket_threshold_met": false,
+            "reason": "Greeting or small talk is handled in automated chat."
+          }
+        },
+        "timestamp": "2026-06-01T07:13:19.267526+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Hello. How can I assist you today?",
+        "metadata": {
+          "language": "en",
+          "emotion": "neutral",
+          "intent": "general_support",
+          "actions": [],
+          "routing_decision": {
+            "intent": "general_support",
+            "sentiment": "neutral",
+            "ticket_threshold_met": false,
+            "reason": "Greeting or small talk is handled in automated chat."
+          }
+        },
+        "timestamp": "2026-06-01T07:13:20.059214+00:00"
+      },
+      {
+        "role": "customer",
+        "content": "Technical / Product Issues",
+        "metadata": {
+          "language": "en",
+          "emotion": "frustrated",
+          "intent": "technical_support",
+          "routing_decision": {
+            "intent": "technical_support",
+            "sentiment": "frustrated",
+            "ticket_threshold_met": false,
+            "reason": "Technical/Product issue was selected, but the specific problem or error is missing."
+          }
+        },
+        "timestamp": "2026-06-01T07:13:27.683214+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Can you please describe the specific problem or error code you are facing?",
+        "metadata": {
+          "language": "en",
+          "emotion": "frustrated",
+          "intent": "technical_support",
+          "actions": [],
+          "slot_state": "awaiting_technical_details",
+          "routing_decision": {
+            "intent": "technical_support",
+            "sentiment": "frustrated",
+            "ticket_threshold_met": false,
+            "reason": "Technical/Product issue was selected, but the specific problem or error is missing."
+          }
+        },
+        "timestamp": "2026-06-01T07:13:27.698010+00:00"
+      }
+    ],
+    "facts": []
+  },
+  "ed566038-e04a-4508-85f9-655be3f41a28": {
+    "customer_id": "demo-customer-101",
+    "turns": [
+      {
+        "role": "customer",
+        "content": "hello i am getting techinacl error",
+        "metadata": {
+          "language": "en",
+          "emotion": "neutral",
+          "intent": "technical_support",
+          "routing_decision": {
+            "intent": "technical_support",
+            "sentiment": "neutral",
+            "ticket_threshold_met": true,
+            "reason": "Technical issue includes the required problem or error detail."
+          }
+        },
+        "timestamp": "2026-06-01T08:23:17.839568+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Thank you for the details. I have successfully logged your issue and created support ticket [97327FBB]. Our technical team will review it.",
+        "metadata": {
+          "language": "en",
+          "emotion": "neutral",
+          "intent": "technical_support",
+          "actions": [
+            {
+              "type": "ticket_created",
+              "label": "Support ticket created",
+              "ticket": {
+                "id": "97327FBB",
+                "customer_id": "demo-customer-101",
+                "title": "Technical or product issue",
+                "description": "hello i am getting techinacl error",
+                "priority": "medium",
+                "status": "open",
+                "emotion": "neutral",
+                "language": "en",
+                "created_at": "2026-06-01T08:23:17.842072Z",
+                "updated_at": "2026-06-01T08:23:17.842072Z"
+              }
+            }
+          ],
+          "slot_state": "technical_ticket_created",
+          "routing_decision": {
+            "intent": "technical_support",
+            "sentiment": "neutral",
+            "ticket_threshold_met": true,
+            "reason": "Technical issue includes the required problem or error detail."
+          }
+        },
+        "timestamp": "2026-06-01T08:23:17.861618+00:00"
+      },
+      {
+        "role": "customer",
+        "content": "My payment failed but money was deducted. I need help now.",
+        "metadata": {
+          "language": "en",
+          "emotion": "urgent",
+          "intent": "payment_failure",
+          "routing_decision": {
+            "intent": "payment_failure",
+            "sentiment": "frustrated",
+            "ticket_threshold_met": false,
+            "reason": "Billing issue needs a transaction reference, Order ID, or account email before ticket creation."
+          }
+        },
+        "timestamp": "2026-06-01T08:24:07.499863+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Please share the transaction reference, Order ID, or account email so I can check the billing issue.",
+        "metadata": {
+          "language": "en",
+          "emotion": "urgent",
+          "intent": "payment_failure",
+          "actions": [],
+          "slot_state": "collecting_billing_details",
+          "routing_decision": {
+            "intent": "payment_failure",
+            "sentiment": "frustrated",
+            "ticket_threshold_met": false,
+            "reason": "Billing issue needs a transaction reference, Order ID, or account email before ticket creation."
+          }
+        },
+        "timestamp": "2026-06-01T08:24:07.519198+00:00"
+      },
+      {
+        "role": "customer",
+        "content": "Order / Shipping Issues",
+        "metadata": {
+          "language": "en",
+          "emotion": "frustrated",
+          "intent": "order_tracking",
+          "routing_decision": {
+            "intent": "order_tracking",
+            "sentiment": "frustrated",
+            "ticket_threshold_met": false,
+            "reason": "No ticket threshold was met; continue automated support."
+          }
+        },
+        "timestamp": "2026-06-01T08:24:16.190693+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "I understand you're having some issues with your order. I've checked on the status, and it appears your order is currently \"In transit\" with an estimated arrival date of June 3, 2026. Can you please tell me more about the specific problem you're experiencing with your order or shipping?",
+        "metadata": {
+          "language": "en",
+          "emotion": "frustrated",
+          "intent": "order_tracking",
+          "actions": [
+            {
+              "type": "order_tracking",
+              "label": "Order status fetched",
+              "eta": "2026-06-03",
+              "status": "In transit"
+            }
+          ],
+          "routing_decision": {
+            "intent": "order_tracking",
+            "sentiment": "frustrated",
+            "ticket_threshold_met": false,
+            "reason": "No ticket threshold was met; continue automated support."
+          }
+        },
+        "timestamp": "2026-06-01T08:24:16.953275+00:00"
+      }
+    ],
+    "facts": [
+      "Customer has discussed a payment issue.",
+      "Customer has discussed an order concern.",
+      "Customer has discussed an order concern.",
+      "Customer has discussed an order concern."
+    ]
+  },
+  "1818c2ed-a012-4f79-bbc6-0bc606a3dabe": {
+    "customer_id": "demo-customer-101",
+    "turns": [
+      {
+        "role": "customer",
+        "content": "Order / Shipping Issues",
+        "metadata": {
+          "language": "en",
+          "emotion": "frustrated",
+          "intent": "order_tracking",
+          "routing_decision": {
+            "intent": "order_tracking",
+            "sentiment": "frustrated",
+            "ticket_threshold_met": false,
+            "reason": "No ticket threshold was met; continue automated support."
+          }
+        },
+        "timestamp": "2026-06-01T08:27:58.604430+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "I can see this has been frustrating. Let me make this simpler and fix the next step. Order status fetched. Your case is being tracked, and I will stay with you until it is resolved.",
+        "metadata": {
+          "language": "en",
+          "emotion": "frustrated",
+          "intent": "order_tracking",
+          "actions": [
+            {
+              "type": "order_tracking",
+              "label": "Order status fetched",
+              "eta": "2026-06-03",
+              "status": "In transit"
+            }
+          ],
+          "routing_decision": {
+            "intent": "order_tracking",
+            "sentiment": "frustrated",
+            "ticket_threshold_met": false,
+            "reason": "No ticket threshold was met; continue automated support."
+          }
+        },
+        "timestamp": "2026-06-01T08:28:06.696500+00:00"
+      },
+      {
+        "role": "customer",
+        "content": "Technical / Product Issues",
+        "metadata": {
+          "language": "en",
+          "emotion": "frustrated",
+          "intent": "technical_support",
+          "routing_decision": {
+            "intent": "technical_support",
+            "sentiment": "frustrated",
+            "ticket_threshold_met": false,
+            "reason": "Technical/Product issue was selected, but the specific problem or error is missing."
+          }
+        },
+        "timestamp": "2026-06-01T08:29:17.137965+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "I see you'd like to switch over to a Technical/Product issue. Let's look into that for you. Can you please describe the specific problem or error you are facing?",
+        "metadata": {
+          "language": "en",
+          "emotion": "frustrated",
+          "intent": "technical_support",
+          "actions": [],
+          "slot_state": "awaiting_technical_details",
+          "routing_decision": {
+            "intent": "technical_support",
+            "sentiment": "frustrated",
+            "ticket_threshold_met": false,
+            "reason": "Technical/Product issue was selected, but the specific problem or error is missing."
+          }
+        },
+        "timestamp": "2026-06-01T08:29:17.168999+00:00"
+      }
+    ],
+    "facts": [
+      "Customer has discussed an order concern.",
+      "Customer has discussed an order concern."
+    ]
+  }
+}
